@@ -1,14 +1,13 @@
 sinjir,sinjir_ime,prodavnica_id,prodavnica,adresa,status,poraka,datum_cenovnik,redovi,akcii,posledno_uspesno,izvor
-kam,КАМ,46,Штип,ул. Сутјеска 4Д,ok,,2026-11-18,1452,13,2026-11-28,https://kam.mk/2026/11/28/46.pdf
-kam,КАМ,23,Штип - 1,ул. Сремски Фронт бр. 7,ok,,2026-11-28,1813,61,2026-11-28,https://kam.mk/2026/11/28/23.pdf
-kam,КАМ,36,Штип - 2,Кеј Маршал Тито бр.19,ok,,2026-11-28,1741,62,2026-11-28,https://kam.mk/2026/11/28/36.pdf
+kam,КАМ,46,Штип,ул. Сутјеска 4Д,ok,,2026-11-30,553,15,2026-11-30,https://kam.mk/2026/11/30/46.pdf
+kam,КАМ,23,Штип - 1,ул. Сремски Фронт бр. 7,ok,,2026-11-30,1806,63,2026-11-30,https://kam.mk/2026/11/30/23.pdf
+kam,КАМ,36,Штип - 2,Кеј Маршал Тито бр.19,ok,,2026-11-30,1751,74,2026-11-30,https://kam.mk/2026/11/30/36.pdf
 kipper,Кипер,kipper-167-shtip,KIPPER 167 SHTIP,,prazen,https://kipper.mk/mk/kipper-167-shtip/: ценовникот нема ниту еден ред,,,,,https://kipper.mk/mk/kipper-167-shtip/
-ramstore,Рамстор,ramstore-shtip,РАМСТОРЕ ШТИП,"ул. Тошо Арсов бр. 32, Штип",ok,,2026-11-28,6218,1040,2026-11-28,https://ramstore.com.mk/marketi/ramstore-shtip/
-ramstore,Рамстор,ramstore-shtip-luna,РАМСТОРЕ ШТИП ЛУНА,"Ул. Борис Крајгер бр.20А, Штип",ok,,2026-11-28,7707,1200,2026-11-28,https://ramstore.com.mk/marketi/ramstore-shtip-luna/
-stokomak,Стокомак,30,ШТИП,,ok,,,2648,46,2026-11-28,https://stokomak.proverkanaceni.mk/?org=30
-stokomak,Стокомак,46,ШТИП 2,,ok,,,2763,44,2026-11-28,https://stokomak.proverkanaceni.mk/?org=46
-stokomak,Стокомак,71,ШТИП 3,,ok,,,2866,49,2026-11-28,https://stokomak.proverkanaceni.mk/?org=71
-zito,Жито маркети,24,24 Штип Сењак,,ok,,,4812,627,2026-11-28,https://zito.proverkanaceni.mk/?org=24
-zito,Жито маркети,75,75 Жито Штип 2 Влез,,ok,,,5429,763,2026-11-28,https://zito.proverkanaceni.mk/?org=75
-zito,Жито маркети,76,76 Жито Штип Центар,,prazen,https://zito.proverkanaceni.mk/?org=76: ценовникот нема ред,,,,,https://zito.proverkanaceni.mk/?org=76
-zito,Жито маркети,89,89 Штип градинка,,ok,,,7,0,2026-11-28,https://zito.proverkanaceni.mk/?org=89
+ramstore,Рамстор,ramstore-shtip,РАМСТОРЕ ШТИП,"ул. Тошо Арсов бр. 32, Штип",ok,,2026-11-30,6194,991,2026-11-30,https://ramstore.com.mk/marketi/ramstore-shtip/
+ramstore,Рамстор,ramstore-shtip-luna,РАМСТОРЕ ШТИП ЛУНА,"Ул. Борис Крајгер бр.20А, Штип",ok,,2026-11-30,7665,1122,2026-11-30,https://ramstore.com.mk/marketi/ramstore-shtip-luna/
+stokomak,Стокомак,30,ШТИП,,padna,SourceUnavailable: https://stokomak.proverkanaceni.mk/ е недостапен по 4 обиди: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011),,2648,46,2026-11-28,https://stokomak.proverkanaceni.mk/?org=30
+stokomak,Стокомак,46,ШТИП 2,,padna,SourceUnavailable: https://stokomak.proverkanaceni.mk/ е недостапен по 4 обиди: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011),,2763,44,2026-11-28,https://stokomak.proverkanaceni.mk/?org=46
+stokomak,Стокомак,71,ШТИП 3,,padna,SourceUnavailable: https://stokomak.proverkanaceni.mk/ е недостапен по 4 обиди: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011),,2866,49,2026-11-28,https://stokomak.proverkanaceni.mk/?org=71
+zito,Жито маркети,24,24 Штип Сењак,,padna,SourceUnavailable: https://zito.proverkanaceni.mk/ е недостапен по 4 обиди: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011),,4812,627,2026-11-28,https://zito.proverkanaceni.mk/?org=24
+zito,Жито маркети,75,75 Жито Штип 2 Влез,,padna,SourceUnavailable: https://zito.proverkanaceni.mk/ е недостапен по 4 обиди: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011),,5429,763,2026-11-28,https://zito.proverkanaceni.mk/?org=75
+zito,Жито маркети,89,89 Штип градинка,,padna,SourceUnavailable: https://zito.proverkanaceni.mk/ е недостапен по 4 обиди: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011),,7,0,2026-11-28,https://zito.proverkanaceni.mk/?org=89
