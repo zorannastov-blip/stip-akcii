@@ -1,10 +1,10 @@
 sinjir,sinjir_ime,prodavnica_id,prodavnica,adresa,status,poraka,datum_cenovnik,redovi,akcii,posledno_uspesno,izvor
-kam,КАМ,46,Штип,ул. Сутјеска 4Д,ok,,2026-12-01,553,14,2026-12-01,https://kam.mk/2026/12/01/46.pdf
-kam,КАМ,23,Штип - 1,ул. Сремски Фронт бр. 7,ok,,2026-12-01,1812,78,2026-12-01,https://kam.mk/2026/12/01/23.pdf
-kam,КАМ,36,Штип - 2,Кеј Маршал Тито бр.19,ok,,2026-12-01,1746,74,2026-12-01,https://kam.mk/2026/12/01/36.pdf
+kam,КАМ,46,Штип,ул. Сутјеска 4Д,ok,,2026-12-02,870,27,2026-12-02,https://kam.mk/2026/12/02/46.pdf
+kam,КАМ,23,Штип - 1,ул. Сремски Фронт бр. 7,ok,,2026-12-02,1823,76,2026-12-02,https://kam.mk/2026/12/02/23.pdf
+kam,КАМ,36,Штип - 2,Кеј Маршал Тито бр.19,ok,,2026-12-02,1733,67,2026-12-02,https://kam.mk/2026/12/02/36.pdf
 kipper,Кипер,kipper-167-shtip,KIPPER 167 SHTIP,,prazen,https://kipper.mk/mk/kipper-167-shtip/: ценовникот нема ниту еден ред,,,,,https://kipper.mk/mk/kipper-167-shtip/
-ramstore,Рамстор,ramstore-shtip,РАМСТОРЕ ШТИП,"ул. Тошо Арсов бр. 32, Штип",ok,,2026-12-01,6195,940,2026-12-01,https://ramstore.com.mk/marketi/ramstore-shtip/
-ramstore,Рамстор,ramstore-shtip-luna,РАМСТОРЕ ШТИП ЛУНА,"Ул. Борис Крајгер бр.20А, Штип",ok,,2026-12-01,7804,1079,2026-12-01,https://ramstore.com.mk/marketi/ramstore-shtip-luna/
+ramstore,Рамстор,ramstore-shtip,РАМСТОРЕ ШТИП,"ул. Тошо Арсов бр. 32, Штип",ok,,2026-12-02,6197,941,2026-12-02,https://ramstore.com.mk/marketi/ramstore-shtip/
+ramstore,Рамстор,ramstore-shtip-luna,РАМСТОРЕ ШТИП ЛУНА,"Ул. Борис Крајгер бр.20А, Штип",ok,,2026-12-02,7812,1093,2026-12-02,https://ramstore.com.mk/marketi/ramstore-shtip-luna/
 stokomak,Стокомак,30,ШТИП,,padna,SourceUnavailable: https://stokomak.proverkanaceni.mk/ е недостапен по 4 обиди: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011),,2648,46,2026-11-28,https://stokomak.proverkanaceni.mk/?org=30
 stokomak,Стокомак,46,ШТИП 2,,padna,SourceUnavailable: https://stokomak.proverkanaceni.mk/ е недостапен по 4 обиди: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011),,2763,44,2026-11-28,https://stokomak.proverkanaceni.mk/?org=46
 stokomak,Стокомак,71,ШТИП 3,,padna,SourceUnavailable: https://stokomak.proverkanaceni.mk/ е недостапен по 4 обиди: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011),,2866,49,2026-11-28,https://stokomak.proverkanaceni.mk/?org=71
