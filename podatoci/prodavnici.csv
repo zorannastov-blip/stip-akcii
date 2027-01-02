@@ -1,14 +1,14 @@
 sinjir,sinjir_ime,prodavnica_id,prodavnica,adresa,status,poraka,datum_cenovnik,redovi,akcii,posledno_uspesno,izvor
-kam,КАМ,46,Штип,ул. Сутјеска 4Д,prazen,https://kam.mk/2027/01/01/46.pdf: ценовникот нема ниту еден ред,,1,0,2026-12-31,https://kam.mk/2027/01/01/46.pdf
-kam,КАМ,23,Штип - 1,ул. Сремски Фронт бр. 7,ok,,2027-01-01,1825,77,2027-01-01,https://kam.mk/2027/01/01/23.pdf
-kam,КАМ,36,Штип - 2,Кеј Маршал Тито бр.19,ok,,2027-01-01,1748,71,2027-01-01,https://kam.mk/2027/01/01/36.pdf
+kam,КАМ,46,Штип,ул. Сутјеска 4Д,prazen,https://kam.mk/2027/01/02/46.pdf: ценовникот нема ниту еден ред,,1,0,2026-12-31,https://kam.mk/2027/01/02/46.pdf
+kam,КАМ,23,Штип - 1,ул. Сремски Фронт бр. 7,ok,,2027-01-02,1825,80,2027-01-02,https://kam.mk/2027/01/02/23.pdf
+kam,КАМ,36,Штип - 2,Кеј Маршал Тито бр.19,ok,,2027-01-02,1748,74,2027-01-02,https://kam.mk/2027/01/02/36.pdf
 kipper,Кипер,kipper-167-shtip,KIPPER 167 SHTIP,,padna,StructureChanged: https://kipper.mk/mk/marketet/: не најдов ниту една продавница (очекував линкови /mk/kipper-<број>-<место>/),,2014,148,2026-12-19,https://kipper.mk/mk/kipper-167-shtip/
 ramstore,Рамстор,ramstore-shtip,РАМСТОРЕ ШТИП,"ул. Тошо Арсов бр. 32, Штип",prazen,https://ramstore.com.mk/marketi/ramstore-shtip/: ценовникот нема ниту еден ред,,6348,1174,2026-12-18,https://ramstore.com.mk/marketi/ramstore-shtip/
 ramstore,Рамстор,ramstore-shtip-luna,РАМСТОРЕ ШТИП ЛУНА,"Ул. Борис Крајгер бр.20А, Штип",prazen,https://ramstore.com.mk/marketi/ramstore-shtip-luna/: ценовникот нема ниту еден ред,,7956,1533,2026-12-18,https://ramstore.com.mk/marketi/ramstore-shtip-luna/
-stokomak,Стокомак,30,ШТИП,,ok,,,2714,94,2027-01-01,https://stokomak.proverkanaceni.mk/?org=30
-stokomak,Стокомак,46,ШТИП 2,,ok,,,2850,94,2027-01-01,https://stokomak.proverkanaceni.mk/?org=46
-stokomak,Стокомак,71,ШТИП 3,,ok,,,2907,95,2027-01-01,https://stokomak.proverkanaceni.mk/?org=71
-zito,Жито маркети,24,24 Штип Сењак,,ok,,,5097,647,2027-01-01,https://zito.proverkanaceni.mk/?org=24
-zito,Жито маркети,75,75 Жито Штип 2 Влез,,ok,,,4926,630,2027-01-01,https://zito.proverkanaceni.mk/?org=75
+stokomak,Стокомак,30,ШТИП,,ok,,,2729,91,2027-01-02,https://stokomak.proverkanaceni.mk/?org=30
+stokomak,Стокомак,46,ШТИП 2,,ok,,,2849,91,2027-01-02,https://stokomak.proverkanaceni.mk/?org=46
+stokomak,Стокомак,71,ШТИП 3,,ok,,,2907,91,2027-01-02,https://stokomak.proverkanaceni.mk/?org=71
+zito,Жито маркети,24,24 Штип Сењак,,ok,,,5118,816,2027-01-02,https://zito.proverkanaceni.mk/?org=24
+zito,Жито маркети,75,75 Жито Штип 2 Влез,,ok,,,4844,737,2027-01-02,https://zito.proverkanaceni.mk/?org=75
 zito,Жито маркети,76,76 Жито Штип Центар,,prazen,https://zito.proverkanaceni.mk/?org=76: ценовникот нема ред,,,,,https://zito.proverkanaceni.mk/?org=76
-zito,Жито маркети,89,89 Штип градинка,,ok,,,7,0,2027-01-01,https://zito.proverkanaceni.mk/?org=89
+zito,Жито маркети,89,89 Штип градинка,,ok,,,7,2,2027-01-02,https://zito.proverkanaceni.mk/?org=89
